@@ -1,0 +1,4 @@
+/* contact.html page styles */
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:32px;padding-top:40px;align-items:start}
+.contact-info{display:grid;gap:16px}.contact-info img{border-radius:var(--r);aspect-ratio:16/10;object-fit:cover;width:100%}
+.contact .form{padding:28px}
