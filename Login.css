@@ -1,0 +1,15 @@
+/* login.html page styles */
+.auth{display:grid;grid-template-columns:1.1fr 1fr;min-height:calc(100vh - 68px)}
+.auth-photo{background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:48px;color:#fff}
+.auth-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,37,64,.92),rgba(10,37,64,.25) 70%)}
+.auth-photo div{position:relative;z-index:1;max-width:40ch;animation:rise .9s .2s both}
+.auth-photo h2{color:#fff;font-size:2.4rem;margin-bottom:8px;border-bottom:4px solid var(--gold);display:inline-block;padding-bottom:6px}
+.auth-panel{background:#fff;padding:48px clamp(24px,6vw,80px);align-self:center;max-width:560px;width:100%;margin:0 auto}
+.tabs{display:flex;border-bottom:2px solid var(--line);margin-bottom:28px}
+.tabs button{flex:1;background:none;border:0;padding:12px;font:600 1rem Inter,sans-serif;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{color:var(--ocean);border-color:var(--teal)}
+.auth-panel h1{font-size:1.8rem;margin-bottom:8px}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:10px}
+legend{font-size:.9rem;font-weight:500;padding:0 6px}
+.radio{display:flex;gap:8px;align-items:center;font-weight:400!important}
+.hide-on-auth{margin-top:0}
