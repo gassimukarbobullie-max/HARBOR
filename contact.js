@@ -5,46 +5,52 @@ const successMessage = document.getElementById("note");
 if (form) {
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-
     errorMessage.textContent = "";
-    successMessage.textContent = "";
     successMessage.hidden = true;
 
-    if (!form.checkValidity()) {
-      form.reportValidity();
+    const name = document.getElementById("n").value.trim();
+    const email = document.getElementById("e").value.trim();
+    const subject = document.getElementById("s").value.trim();
+    const message = document.getElementById("m").value.trim();
+
+    if (!name || !email || !subject || !message) {
+      errorMessage.textContent = "Please complete all fields.";
+      return;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(email)) {
+      errorMessage.textContent = "Please enter a valid email address.";
       return;
     }
 
     const submitButton = form.querySelector('button[type="submit"]');
-
     submitButton.disabled = true;
     submitButton.textContent = "Sending...";
 
     try {
-      const response = await fetch("https://formspree.io/f/xdezdlwj", {
+      const formData = new FormData(form);
+      formData.append("_subject", `HARBOR Contact: ${subject}`);
+
+      const response = await fetch(form.action, {
         method: "POST",
-        body: new FormData(form),
-        headers: {
-          Accept: "application/json",
-        },
+        body: formData,
+        headers: { Accept: "application/json" }
       });
 
-      const result = await response.json();
-
-      if (!response.ok) {
-        throw new Error(result.error || "Message could not be sent.");
+      if (response.ok) {
+        successMessage.textContent = "Thank you! Your message has been sent successfully.";
+        successMessage.hidden = false;
+        form.reset();
+      } else {
+        const data = await response.json().catch(() => ({}));
+        errorMessage.textContent =
+          data.errors && data.errors.length
+            ? data.errors.map((e) => e.message).join(", ")
+            : "Sorry, your message could not be sent. Please try again.";
       }
-
-      successMessage.textContent =
-        "Thank you! Your message has been sent successfully.";
-
-      successMessage.hidden = false;
-      form.reset();
     } catch (error) {
-      errorMessage.textContent =
-        "Sorry, your message could not be sent. Please try again.";
-
-      console.error("Contact form error:", error);
+      errorMessage.textContent = "Network error. Please check your connection and try again.";
     } finally {
       submitButton.disabled = false;
       submitButton.textContent = "Send message";

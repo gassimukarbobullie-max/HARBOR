@@ -1,27 +1,51 @@
-<form id="contactForm" class="form card pad" action="https://formspree.io/f/xdezdlwj" method="POST">
-    <div class="two">
-        <div>
-            <label for="n">Name</label>
-            <input id="n" type="text" name="name" autocomplete="name" placeholder="Your full name" required>
-        </div>
+<main id="main" tabindex="-1">
 
-        <div>
-            <label for="e">Email</label>
-            <input id="e" type="email" name="_replyto" autocomplete="email" placeholder="Your email address" required>
-        </div>
+  <section class="page-head dark">
+    <div class="wrap">
+      <span class="eyebrow eyebrow-light">WE WOULD LOVE TO HEAR FROM YOU</span>
+      <h1>Contact us</h1>
+      <p class="lead">Questions about hiring, working or your account? Send us a message.</p>
     </div>
+  </section>
 
-    <label for="s">Subject</label>
-    <input id="s" type="text" name="_subject" placeholder="Enter your subject" required>
+  <section class="wrap contact">
+    <aside class="contact-info">
+      <img src="assets/images/contact-team.jpg" alt="The HARBOR team standing together outdoors" loading="lazy">
+      <div class="card pad">
+        <h3>Where we are</h3>
+        <p>Freetown, Sierra Leone</p>
+      </div>
+      <div class="card pad" id="emailCard" hidden>
+        <h3>Email</h3>
+        <p id="emailText"></p>
+      </div>
+    </aside>
 
-    <label for="m">Message</label>
-    <textarea id="m" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+    <form id="contactForm" class="form card pad" action="https://formspree.io/f/xdezdlwj" method="POST" novalidate>
+      <div class="two">
+        <div>
+          <label for="n">Name</label>
+          <input id="n" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="e">Email</label>
+          <input id="e" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
 
-    <p class="err" id="err" role="alert"></p>
+      <label for="s">Subject</label>
+      <input id="s" name="subject" type="text" required>
 
-    <button class="btn btn-primary" type="submit">
-        Send message
-    </button>
+      <label for="m">Message</label>
+      <textarea id="m" name="message" rows="6" required></textarea>
 
-    <div class="note" id="note" role="status" hidden></div>
-</form>
+      <!-- Spam trap: keep hidden, bots fill it in -->
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <div class="note" id="note" role="status" hidden></div>
+    </form>
+  </section>
+
+</main>
