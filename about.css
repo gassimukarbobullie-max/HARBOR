@@ -1,0 +1,9 @@
+/* about.html page styles */
+.about-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding-top:64px}
+.about-hero img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%;animation:drift 1.6s ease-out both}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:56px 22px 22px}
+.steps li::before{content:counter(s);position:absolute;top:18px;left:22px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:var(--ocean);display:grid;place-items:center;font:700 .9rem Poppins,sans-serif}
+.steps p{color:var(--muted)}
+.ticks{list-style:none;padding:0;margin-top:12px;display:grid;gap:10px}.ticks li{padding-left:26px;position:relative}.ticks li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:6px;border-left:2px solid var(--teal-d);border-bottom:2px solid var(--teal-d);transform:rotate(-45deg)}
+.prose{max-width:720px}.prose h2{font-size:1.2rem;margin:24px 0 6px}
