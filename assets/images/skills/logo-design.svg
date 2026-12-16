@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Logo design">
+<rect width="800" height="500" fill="#F3EFE8"/>
+<g stroke="#D9D2C5" stroke-width="1" fill="none"><path d="M0 125H800M0 250H800M0 375H800M200 0V500M400 0V500M600 0V500"/><circle cx="400" cy="250" r="150"/><circle cx="400" cy="250" r="100"/></g>
+<g><circle cx="365" cy="250" r="95" fill="#14213D"/><circle cx="435" cy="250" r="95" fill="#FF6B35" style="mix-blend-mode:multiply"/><path d="M400 175a95 95 0 0 1 0 150a95 95 0 0 1 0-150z" fill="#F7B32B"/></g>
+<g fill="#fff" stroke="#14213D" stroke-width="2"><rect x="270" y="150" width="10" height="10"/><rect x="520" y="150" width="10" height="10"/><rect x="270" y="340" width="10" height="10"/><rect x="520" y="340" width="10" height="10"/></g>
+<g stroke="#14213D" stroke-width="1.5"><path d="M275 155L190 95M525 155L610 95"/></g><g fill="#14213D"><circle cx="190" cy="95" r="5"/><circle cx="610" cy="95" r="5"/></g>
+<g transform="translate(60 395)"><rect width="46" height="46" rx="8" fill="#14213D"/><rect x="60" width="46" height="46" rx="8" fill="#FF6B35"/><rect x="120" width="46" height="46" rx="8" fill="#F7B32B"/><rect x="180" width="46" height="46" rx="8" fill="#F3EFE8" stroke="#14213D" stroke-width="2"/></g>
+<text x="740" y="440" text-anchor="end" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="34" fill="#14213D">Aa</text>
+</svg>

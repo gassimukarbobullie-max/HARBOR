@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Animation">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1F4B"/><stop offset="1" stop-color="#3A2A6B"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<path d="M90 380Q200 90 330 380T570 380T740 380" fill="none" stroke="#ffffff33" stroke-width="3" stroke-dasharray="4 10"/>
+<g fill="#FF8A5B"><circle cx="150" cy="300" r="14" opacity=".15"/><circle cx="215" cy="215" r="18" opacity=".28"/><circle cx="270" cy="170" r="22" opacity=".45"/></g>
+<ellipse cx="330" cy="392" rx="46" ry="9" fill="#00000040"/>
+<circle cx="330" cy="352" r="34" fill="#FF8A5B"/><circle cx="320" cy="342" r="9" fill="#FFC9B3" opacity=".7"/>
+<ellipse cx="570" cy="392" rx="40" ry="8" fill="#00000030"/><circle cx="570" cy="345" r="28" fill="#FF8A5B" opacity=".6"/>
+<g transform="translate(70 430)"><rect width="660" height="38" rx="8" fill="#ffffff14"/><g stroke="#ffffff55"><path d="M60 8V30M120 8V30M180 8V30M240 8V30M300 8V30M360 8V30M420 8V30M480 8V30M540 8V30M600 8V30"/></g>
+<g fill="#FFD166"><path d="M120 19l7-9 7 9-7 9z"/><path d="M300 19l7-9 7 9-7 9z"/><path d="M480 19l7-9 7 9-7 9z"/></g><rect x="338" y="-6" width="3" height="50" fill="#fff"/><path d="M332-6h15l-7 10z" fill="#fff"/></g>
+<g transform="translate(60 55)" fill="none" stroke="#ffffff66" stroke-width="2"><rect width="120" height="80" rx="8"/><rect x="140" width="120" height="80" rx="8"/><circle cx="60" cy="52" r="10" fill="#FF8A5B" stroke="none"/><circle cx="200" cy="36" r="10" fill="#FF8A5B" stroke="none"/></g>
+</svg>

@@ -1,0 +1,17 @@
+HARBOR — DESIGN REFRESH V2
+
+IMPORTANT: This is a new, separate folder. Do not open the old HARBOR folder you were using before.
+
+1. Extract this ZIP completely.
+2. Open the newly extracted HARBOR_Design_Refresh_V2 folder.
+3. Open that folder in VS Code.
+4. Start a local server from this folder:
+
+   python -m http.server 8000
+
+5. Visit http://localhost:8000
+6. If the browser still shows an old version, press Ctrl + Shift + R (Windows) to hard-refresh.
+
+The visual refresh is loaded from css/visual-refresh.css?v=20261215-v2 on every HTML page.
+No database or backend is included in this release. Browser data remains local to the device/browser.
+External Unsplash photography and Google Fonts need an internet connection.

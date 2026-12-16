@@ -1,0 +1,49 @@
+HARBOR PROFILE UPDATE — AMINATA OSMAN BANGURA
+
+What changed
+- Added Aminata Osman Bangura as a public talent profile.
+- Added her supplied biography and content creator positioning.
+- Added skills, capabilities, and tools/software.
+- Added her supplied Instagram profile link.
+- Added public email contact: amitbangs283@gmail.com.
+- Added the supplied yellow-top portrait as her profile photo.
+- Added three portfolio project cards using the supplied content-creation and editing images.
+- Added Gassimu Karbo Bullie (UI/UX Designer) as a public talent profile with his links and email.
+- Shortened the About, skills, capabilities and tools sections for both profiles.
+- Gassimu's profile photo added; his name now shows as Gassimu Bullie.
+- Added Matilda Turay (Graphic Designer): photo, email, Instagram, GitHub, Limkokwing education, 5 years experience, 2 portfolio projects.
+- Skills, tools and section numbers are now plain black text (no green boxes or circles).
+- Added local pictures for Logo Design, Animation and Mobile App Development (assets/images/skills/), plus a fallback for any skill photo that fails to load.
+- Kept the existing HARBOR design, HTML/CSS/JavaScript architecture, and no-database approach.
+
+How contact works
+The Contact buttons use a mailto link. Clicking one opens the visitor's configured email application with Aminata's email address pre-filled. Sending the message happens in that email application. A website-hosted inbox or in-site messaging system would require a backend later.
+
+How the profile is stored
+The profile is bundled as a static frontend record in js/data.js. The supplied images are stored locally in assets/images/. No database is required for this profile to appear.
+
+To run
+1. Extract the ZIP.
+2. Open the extracted project folder in VS Code.
+3. Start Live Server from index.html, or run: python -m http.server 8000
+4. Visit http://localhost:8000/find-talent.html to see the profile.
+5. Open the profile using its View profile button.
+
+LATEST UPDATE
+- Added Haja Asuma Sow (Freelance Data Analyst) with photo, links and three dashboard projects.
+- Added the Limkokwing founder poster to Matilda Turay's portfolio.
+- Added four web design projects to Gassimu Bullie's portfolio.
+- Only one Gassimu profile is shown; older copies saved in a browser are hidden.
+- Email addresses are no longer printed on profile pages. The Contact / Send an email buttons open the visitor's email app when clicked.
+
+LATEST UPDATE (3)
+- Added Benjamin Sam Bangura (Software Engineer) with photo, links and two code projects.
+- Login page picture changed to the Freetown waterfront photo (text unchanged).
+- Removed the "Browse every profession..." line from the Explore skills page.
+- All profiles list Limkokwing University under education.
+- Note: build.py is an old generator and no longer matches the pages. Do not run it; edit the HTML, CSS and js files directly.
+
+LATEST UPDATE (4)
+- Contact page picture changed to the team group photo.
+- Every page now has its own HTML, JS and CSS file side by side (index.html/index.js/index.css, contact.html/contact.js/contact.css, etc.). Shared files stay in css/ and js/.
+- Pages that used the same page stylesheet (profiles, marketplace, about) now each have their own copy.
