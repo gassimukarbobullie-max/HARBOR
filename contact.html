@@ -1,4 +1,4 @@
-=<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact | HARBOR</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +15,9 @@
 <main id="main" tabindex="-1">
 <section class="page-head dark"><div class="wrap"><span class="eyebrow eyebrow-light">WE WOULD LOVE TO HEAR FROM YOU</span><h1>Contact us</h1><p class="lead">Questions about hiring, working or your account? Send us a message.</p></div></section>
 <section class="wrap contact"><aside class="contact-info"><img src="assets/images/contact-team.jpg" alt="The HARBOR team standing together outdoors" loading="lazy"><div class="card pad"><h3>Where we are</h3><p>Freetown, Sierra Leone</p></div><div class="card pad" id="emailCard" hidden><h3>Email</h3><p id="emailText"></p></div></aside>
-<form id="contactForm" class="form card pad" novalidate><div class="two"><div><label for="n">Name</label><input id="n" autocomplete="name" required></div><div><label for="e">Email</label><input id="e" type="email" autocomplete="email" required></div></div>
-<label for="s">Subject</label><input id="s" required><label for="m">Message</label><textarea id="m" rows="6" required></textarea>
+<form id="contactForm" class="form card pad" action="https://formspree.io/f/xdezdlwj" method="POST" novalidate><div class="two"><div><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div><div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div></div>
+<label for="s">Subject</label><input id="s" name="subject" required><label for="m">Message</label><textarea id="m" name="message" rows="6" required></textarea>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
 <p class="err" id="err" role="alert"></p><button class="btn btn-primary" type="submit">Send message</button>
 <div class="note" id="note" role="status" hidden></div></form></section></main>
 <footer class="site-footer"><div class="foot">
